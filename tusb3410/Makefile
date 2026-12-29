@@ -12,7 +12,8 @@ CFLAGS =	-c
 
 OBJS=	main.rel usb.rel ser.rel
 
-all : firm.flat tusb3410_autoexec_firmware.inc tusb3410_descriptor_header.inc 
+#all : firm.flat tusb3410_autoexec_firmware.inc tusb3410_descriptor_header.inc 
+all : firm.flat
 
 tusb3410_autoexec_firmware.inc : firm.flat
 	gosh gen-descriptor-header.scm $(VID) $(PID) firm.flat
@@ -30,7 +31,7 @@ ihex/ihex2flat:
 	(cd ihex; make)
 
 clean:	
-	rm -f firm.flat *.asm *.ihx *.lnk *.map *.mem *.lst *.rel *.rst *.sym
+	rm -f firm.flat *.asm *.ihx *.lnk *.map *.mem *.lst *.rel *.rst *.sym *.lk
 	rm -f *~	
 	(cd ihex; make clean)
 

@@ -11,4 +11,4 @@
 *.sym
 boot3410
 tusb3410/ihex/ihex2flat
-
+tusb3410/firm.flat
