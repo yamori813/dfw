@@ -1,14 +1,14 @@
 ###
 ### generic unix
 ###
-#CFLAGS = -DLIBUSB
-#OFILES = usbcom_libusb.o
+CFLAGS = -DLIBUSB
+OFILES = usbcom_libusb.o
 
 ###  
 ###   MacOSX
 ### 
-CFLAGS = -DMacOSX
-OFILES = usbcom_mac.o
+#CFLAGS = -DMacOSX
+#OFILES = usbcom_mac.o
 
 all : libusbcom.a
 
