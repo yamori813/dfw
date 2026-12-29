@@ -20,9 +20,9 @@ BFDLIB    =  -L/usr/local/mspgcc3/lib/x86_64 -lbfd -liberty -lz
 ###    USB library for boot3410.c (not required for standard installation)
 ###
 COMINC     =  -I./libusbcom
-COMLIB     =  -L./libusbcom -lusbcom -framework CoreFoundation -framework IOKit
+#COMLIB     =  -L./libusbcom -lusbcom -framework CoreFoundation -framework IOKit
 ## need to change libusbcom/Makefile as well
-#COMLIB    =  -L./libusbcom -lusbcom -lusb
+COMLIB    =  -L./libusbcom -lusbcom -lusb
 
 ###
 ### HOST specific definitions (if any)
