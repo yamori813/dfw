@@ -1,0 +1,14 @@
+*.o
+*.a
+*.asm
+*.ihx
+*.lk
+*.lst
+*.map
+*.mem
+*.rel
+*.rst
+*.sym
+boot3410
+tusb3410/ihex/ihex2flat
+
