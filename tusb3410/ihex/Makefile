@@ -2,7 +2,7 @@
 # Makefile	INTELHex to Flatfile (binary) converter
 #
 
-CC =		gcc
+CC =		cc
 CFLAGS =	-c -Wall
 
 OBJS=	main.o ihex.o
