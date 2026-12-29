@@ -75,13 +75,13 @@ void isr_usbrst(void) {
 void isrnop(void) { }
 
 // Another 'undocumented feature'. What is irq 1 used for?			*
-void irq1(void) __interrupt 1 {
+void irq1(void) __interrupt(1) {
   BYTE v = VECINT;
   UsbInit();
 }
 
 // The real one irg 0:	*
-void irq0(void) __interrupt 0 __using 0 __naked {
+void irq0(void) __interrupt(0) __using(0) __naked {
   // Es gibt wohl keine vernuenftige Moeglichkeit, den Dispatcher in C zu	*
   // realisieren. Alle Versuche enden in viel zu langem Code oder aber sehr	*
   // 'annoying' warnings. Nun also direkt in Assembler!				*

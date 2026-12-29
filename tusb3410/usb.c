@@ -7,7 +7,8 @@
 #include "usb.h"
 
 extern int SerialSet(tDEVICE_REQUEST __xdata *);
-extern __xdata * SerialGet(tDEVICE_REQUEST __xdata *);
+extern struct line __xdata * SerialGet(tDEVICE_REQUEST __xdata *);
+
 
 /*----------------------------------------------------------------------------+
 | Internal Constant Definition                                                |
