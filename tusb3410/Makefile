@@ -4,8 +4,8 @@
 VID='\#x0451'
 PID='\#xbeef'
 
-CC =		/usr/local/bin/sdcc
-LD =		/usr/local/bin/sdcc
+CC =		sdcc
+LD =		sdcc
 LFLAGS =	--model-small --idata-loc 0xc0 --xram-loc 0xf800 --xram-size 2048 --code-size 16384
 #		                            ^ info for weasels only: the stack grows upwards ...
 CFLAGS =	-c
